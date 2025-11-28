@@ -1,0 +1,10 @@
+C:\Users\305-4\Desktop\shestakov\Shestakov_01_02\bin\Debug\Shestakov_01_02.exe.config
+C:\Users\305-4\Desktop\shestakov\Shestakov_01_02\bin\Debug\Shestakov_01_02.exe
+C:\Users\305-4\Desktop\shestakov\Shestakov_01_02\bin\Debug\Shestakov_01_02.pdb
+C:\Users\305-4\Desktop\shestakov\Shestakov_01_02\obj\Debug\Shestakov_01_02.csproj.AssemblyReference.cache
+C:\Users\305-4\Desktop\shestakov\Shestakov_01_02\obj\Debug\Shestakov_01_02.Form1.resources
+C:\Users\305-4\Desktop\shestakov\Shestakov_01_02\obj\Debug\Shestakov_01_02.Properties.Resources.resources
+C:\Users\305-4\Desktop\shestakov\Shestakov_01_02\obj\Debug\Shestakov_01_02.csproj.GenerateResource.cache
+C:\Users\305-4\Desktop\shestakov\Shestakov_01_02\obj\Debug\Shestakov_01_02.csproj.CoreCompileInputs.cache
+C:\Users\305-4\Desktop\shestakov\Shestakov_01_02\obj\Debug\Shestakov_01_02.exe
+C:\Users\305-4\Desktop\shestakov\Shestakov_01_02\obj\Debug\Shestakov_01_02.pdb
